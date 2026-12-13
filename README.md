@@ -101,21 +101,39 @@
 
 <br/>
 
-## 📌 Featured Projects
+## 📌 Featured Project
 
-<div align="center">
+\<div align="center">
 
-<a href="https://swadishh-ecru.vercel.app/">
-  <img src="https://img.shields.io/badge/🍽️_SWADISHH-Live_Demo-f04324?style=for-the-badge" />
-</a>
+### 🍽️ SWADISHH
 
-<a href="https://github.com/Anuj-Yadav-07/Swadishh">
-  <img src="https://img.shields.io/badge/GitHub-Source_Code-181717?style=for-the-badge&logo=github" />
-</a>
+\<a href="[https://swadishh-ecru.vercel.app/](https://swadishh-ecru.vercel.app/)">
+&#x20; \<img src="[https://img.shields.io/badge/🍽️\_SWADISHH-Live_Demo-f04324?style=for-the-badge](https://img.shields.io/badge/🍽️_SWADISHH-Live_Demo-f04324?style=for-the-badge)" />
+\</a>
+\<a href="[https://github.com/Anuj-Yadav-07/Swadishh](https://github.com/Anuj-Yadav-07/Swadishh)">
+&#x20; \<img src="[https://img.shields.io/badge/GitHub-Source_Code-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-Source_Code-181717?style=for-the-badge\&logo=github)" />
+\</a>
+\<p>\<b>Premium Multi-Cuisine Restaurant & Online Food Ordering Platform\</b>\</p>
 
-<p><b>Premium Multi-Cuisine Restaurant & Online Food Ordering Platform</b></p>
+---
 
-</div>
+### 🎓 FACULTYFLOW
+
+\<a href="[https://facultyflow-rose.vercel.app/](https://facultyflow-rose.vercel.app/)">   \<img src="[https://img.shields.io/badge/🎓\_FACULTYFLOW-Live_Demo-2563eb?style=for-the-badge](https://img.shields.io/badge/🎓_FACULTYFLOW-Live_Demo-2563eb?style=for-the-badge)" /> \</a> \<a href="[https://github.com/Anuj-Yadav-07/FacultyFlow](https://github.com/Anuj-Yadav-07/FacultyFlow)">   \<img src="[https://img.shields.io/badge/GitHub-Source_Code-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-Source_Code-181717?style=for-the-badge\&logo=github)" /> \</a> \<p>\<b>Faculty Workload Management, Course Allocation & Timetable Generation System\</b>\</p>
+
+---
+
+### 🏥 MEDIX
+
+\<a href="[https://medixx-delta.vercel.app/](https://medixx-delta.vercel.app/)">
+&#x20; \<img src="[https://img.shields.io/badge/🏥\_MEDIX-Live_Demo-0d9488?style=for-the-badge](https://img.shields.io/badge/🏥_MEDIX-Live_Demo-0d9488?style=for-the-badge)" />
+\</a>
+\<a href="[https://github.com/Anuj-Yadav-07/MEDIX](https://github.com/Anuj-Yadav-07/MEDIX)">
+&#x20; \<img src="[https://img.shields.io/badge/GitHub-Source_Code-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-Source_Code-181717?style=for-the-badge\&logo=github)" />
+\</a>
+\<p>\<b>Multi-Doctor Healthcare & Medical Consultancy Platform with Online and Offline Consultations\</b>\</p>
+
+\</div>
 
 
 ## 🎯 Current Goals
